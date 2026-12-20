@@ -1,11 +1,181 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<title>我的网站</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DuelingGroundsWiki</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #0a0a0a;
+            color: #e0e0e0;
+            font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        header {
+            background: linear-gradient(135deg, #111111 0%, #1a1a1a 100%);
+            border-bottom: 2px solid #2a2a2a;
+            padding: 32px 24px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.4rem;
+            letter-spacing: 4px;
+            color: #f5f5f5;
+            text-shadow: 0 0 12px rgba(255, 255, 255, 0.15);
+        }
+
+        header p {
+            margin-top: 8px;
+            color: #888888;
+            font-size: 0.95rem;
+        }
+
+        nav {
+            background-color: #121212;
+            border-bottom: 1px solid #222222;
+            padding: 12px 24px;
+            display: flex;
+            justify-content: center;
+            gap: 28px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #aaaaaa;
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: color 0.2s;
+        }
+
+        nav a:hover {
+            color: #ffffff;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 24px 80px;
+        }
+
+        section {
+            background-color: #141414;
+            border: 1px solid #262626;
+            border-radius: 10px;
+            padding: 28px 32px;
+            margin-bottom: 28px;
+        }
+
+        section h2 {
+            color: #ffffff;
+            font-size: 1.5rem;
+            margin-bottom: 14px;
+            padding-left: 12px;
+            border-left: 4px solid #555555;
+        }
+
+        section p {
+            color: #c8c8c8;
+            margin-bottom: 12px;
+        }
+
+        section ul {
+            margin: 8px 0 8px 24px;
+            color: #c8c8c8;
+        }
+
+        section ul li {
+            margin-bottom: 6px;
+        }
+
+        .tag {
+            display: inline-block;
+            background-color: #1f1f1f;
+            border: 1px solid #333333;
+            color: #999999;
+            border-radius: 20px;
+            padding: 4px 14px;
+            font-size: 0.8rem;
+            margin: 4px 6px 4px 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 24px;
+            color: #666666;
+            font-size: 0.85rem;
+            border-top: 1px solid #1e1e1e;
+        }
+    </style>
 </head>
 <body>
-<h1>欢迎来到我的网站</h1>
-<p>这里放你的内容、图片等</p>
+
+    <header>
+        <h1>DuelingGroundsWiki</h1>
+        <p>决斗场百科 · 资料存档与攻略指南</p>
+    </header>
+
+    <nav>
+        <a href="#overview">概述</a>
+        <a href="#rules">规则</a>
+        <a href="#characters">角色</a>
+        <a href="#tips">攻略</a>
+    </nav>
+
+    <main>
+        <section id="overview">
+            <h2>概述</h2>
+            <p>
+                DuelingGrounds 是一个以双人对战为核心的决斗场地。在这里，选手将根据既定规则进行切磋，
+                比拼反应速度、战术安排与临场判断。本 Wiki 用于记录场地设定、角色资料以及各种对战技巧。
+            </p>
+            <div>
+                <span class="tag">PvP</span>
+                <span class="tag">竞技场</span>
+                <span class="tag">策略对战</span>
+            </div>
+        </section>
+
+        <section id="rules">
+            <h2>基础规则</h2>
+            <ul>
+                <li>每局对战由两名选手参与，先达成胜利条件的一方获胜。</li>
+                <li>比赛过程中禁止使用未经允许的外部工具或脚本。</li>
+                <li>每回合有固定的思考与操作时间，超时将受到判定。</li>
+                <li>若双方同时满足胜利条件，将按照比分或加赛规则处理。</li>
+            </ul>
+        </section>
+
+        <section id="characters">
+            <h2>角色资料</h2>
+            <p>这里暂时放置角色介绍占位内容，后续可以补充技能、属性、克制关系等详细信息。</p>
+            <ul>
+                <li><strong>角色 A：</strong>擅长正面进攻，爆发伤害较高。</li>
+                <li><strong>角色 B：</strong>偏向防守与控制，适合打消耗战。</li>
+                <li><strong>角色 C：</strong>机动性强，擅长拉扯和绕后。</li>
+            </ul>
+        </section>
+
+        <section id="tips">
+            <h2>对战小贴士</h2>
+            <p>
+                开局不要急于进攻，先观察对手的走位和技能冷却情况。保留关键技能用于反打，
+                比盲目输出更容易掌握节奏。同时注意地图中的掩体与刷新点，它们往往决定团战的走向。
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        © 2026 DuelingGroundsWiki · 内容持续更新中
+    </footer>
+
 </body>
 </html>
